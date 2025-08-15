@@ -1,0 +1,611 @@
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+ <title>Jaya Agung Pro</title> 
+  <link rel="icon" type="image/x-icon" href="assets/logo.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-50 text-gray-800 scroll-smooth font-inter">
+
+<!-- Navbar -->
+<header class="bg-white shadow-md fixed top-0 left-0 w-full z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="flex items-center space-x-2">
+      <img src="assets/logo.png" alt="Jaya Agung Pro" class="h-12 w-16">
+    </a>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex space-x-8 font-medium text-gray-700">
+      <a href="#home" class="hover:text-indigo-600 transition">Beranda</a>
+      <a href="#produk" class="hover:text-indigo-600 transition">Produk</a>
+      <a href="#cara" class="hover:text-indigo-600 transition">Layanan</a>
+      <a href="#testimoni" class="hover:text-indigo-600 transition">Testimoni</a>
+      <a href="#kontak" class="hover:text-indigo-600 transition">Kontak</a>
+    </nav>
+
+    <!-- Hamburger Toggle -->
+    <button id="menu-btn" class="md:hidden w-10 h-10 flex flex-col justify-center items-center space-y-1 relative z-[60] group">
+      <span class="block w-6 h-0.5 bg-indigo-600 transition-transform duration-300 group-[.open]:rotate-45 group-[.open]:translate-y-1.5"></span>
+      <span class="block w-6 h-0.5 bg-indigo-600 transition-opacity duration-300 group-[.open]:opacity-0"></span>
+      <span class="block w-6 h-0.5 bg-indigo-600 transition-transform duration-300 group-[.open]:-rotate-45 group-[.open]:-translate-y-1.5"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <nav id="mobile-menu" class="absolute top-full left-0 w-full bg-white shadow-md py-6 px-6 transform -translate-y-full opacity-0 pointer-events-none transition-all duration-300 md:hidden">
+    <a href="#home" class="block py-2 text-gray-700 font-medium hover:text-indigo-600">Beranda</a>
+    <a href="#produk" class="block py-2 text-gray-700 font-medium hover:text-indigo-600">Produk</a>
+    <a href="#cara" class="block py-2 text-gray-700 font-medium hover:text-indigo-600">Cara Kerja</a>
+    <a href="#testimoni" class="block py-2 text-gray-700 font-medium hover:text-indigo-600">Testimoni</a>
+    <a href="#kontak" class="block py-2 text-gray-700 font-medium hover:text-indigo-600">Kontak</a>
+  </nav>
+</header>
+
+
+<!-- Hero Section -->
+<section id="home" class="relative py-24 md:py-32 bg-gradient-to-br from-red-50 to-white overflow-hidden font-inter">
+  <!-- Ornamen Blur -->
+  <div class="absolute top-[-6rem] left-[-6rem] w-64 h-64 bg-red-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float-slow"></div>
+  <div class="absolute bottom-[-6rem] right-[-6rem] w-80 h-80 bg-red-300 rounded-full mix-blend-multiply filter blur-2xl opacity-30 animate-float-slow2"></div>
+
+  <div class="max-w-7xl mx-auto px-6 flex flex-col-reverse md:flex-row items-center justify-between gap-16 relative z-10">
+    <!-- Teks -->
+    <div class="w-full md:w-1/2 text-center md:text-left animate__animated animate__fadeInLeft" data-aos="fade-up" data-aos-delay="100">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 tracking-tight animate__animated animate__fadeInUp animate__delay-1s">
+        Cetak <span class="text-red-600">Cepat, Berkualitas</span><br>untuk Semua Kebutuhan Anda
+      </h1>
+      <p class="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed animate__animated animate__fadeIn animate__delay-2s">
+        Jaya Agung Pro Digital Printing menyediakan layanan cetak banner, spanduk, brosur, kartu nama, hingga produk promosi lainnya. Desain menarik, hasil tajam, dan harga bersahabat untuk bisnis maupun acara Anda.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate__animated animate__fadeInUp animate__delay-3s">
+        <a href="#produk" class="inline-block bg-red-600 text-white px-7 py-3 rounded-full text-base font-medium hover:bg-red-700 transition duration-300 shadow-lg">
+          Lihat Produk
+        </a>
+        <a href="#kontak" class="inline-block border border-red-600 text-red-600 px-7 py-3 rounded-full text-base font-medium hover:bg-red-100 transition duration-300">
+          Hubungi Kami
+        </a>
+      </div>
+    </div>
+
+    <!-- Ilustrasi -->
+    <div class="w-full md:w-1/2 mb-10 md:mb-0" data-aos="fade-left">
+      <img src="assets/hero-illustration.png" alt="Ilustrasi layanan cetak digital printing" class="w-full max-w-md mx-auto md:mx-0 rounded-xl shadow-xl animate-float">
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Produk Section -->
+<section id="produk" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-red-700 mb-12">
+      Produk & Layanan Jaya Agung Pro
+    </h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+      
+      <!-- Banner & Spanduk -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/banner.png" alt="Banner" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Banner & Spanduk</h3>
+        <p class="text-sm text-gray-600 mb-4">Cetak berbagai ukuran, kualitas terbaik untuk Anda.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Banner%20&%20Spanduk"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- X Banner -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/xbanner.png" alt="X Banner" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">X Banner</h3>
+        <p class="text-sm text-gray-600 mb-4">Ringan, praktis, dan cocok untuk event indoor & outdoor.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20X%20Banner"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Roll Up Banner -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/rollup.png" alt="Roll Up Banner" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Roll Up Banner</h3>
+        <p class="text-sm text-gray-600 mb-4">Mudah dibawa & pasang, ideal untuk promosi.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Roll%20Up%20Banner"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Brosur & Flyer -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/brosur.png" alt="Brosur & Flyer" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Brosur & Flyer</h3>
+        <p class="text-sm text-gray-600 mb-4">Desain menarik, cetak berkualitas untuk promosi.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Brosur%20&%20Flyer"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Nota -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/nota.png" alt="Nota" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Nota</h3>
+        <p class="text-sm text-gray-600 mb-4">Cetak nota berkualitas, sesuai kebutuhan usaha Anda.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Nota"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Piagam / Sertifikat -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/piagam.png" alt="Piagam" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Piagam / Sertifikat</h3>
+        <p class="text-sm text-gray-600 mb-4">Cetak piagam formal dengan desain elegan.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Piagam"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Stiker -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/stiker.png" alt="Stiker" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Stiker</h3>
+        <p class="text-sm text-gray-600 mb-4">Desain custom, tahan lama, dan cetakan tajam.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Stiker"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+      <!-- Kaos / Jersey -->
+      <div class="bg-white shadow-md rounded-lg p-6 text-center border hover:shadow-xl transition duration-300">
+        <img src="assets/produk/kaos.png" alt="Kaos" class="w-16 h-16 mx-auto mb-4">
+        <h3 class="font-semibold text-lg text-gray-800 mb-2">Kaos / Jersey</h3>
+        <p class="text-sm text-gray-600 mb-4">Sablon & printing berkualitas tinggi untuk Anda.</p>
+        <a href="https://wa.me/6287770713632?text=Halo%20Jaya%20Agung%20Pro,%20saya%20ingin%20pesan%20Kaos%20atau%20Jersey"
+           class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition">Pesan Sekarang</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Cara Transaksi -->
+<section id="cara" class="relative py-20 bg-red-50 overflow-hidden">
+  <!-- Ornamen Blur -->
+  <div class="absolute top-[-3rem] left-[-3rem] w-72 h-72 bg-red-100 rounded-full filter blur-3xl opacity-30 z-0 animate-float-slow"></div>
+  <div class="absolute bottom-[-4rem] right-[-4rem] w-96 h-96 bg-rose-200 rounded-full filter blur-2xl opacity-30 z-0 animate-float-slow2"></div>
+
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <h3 class="text-3xl sm:text-4xl font-extrabold text-center text-red-700 mb-12">
+      Cara Transaksi di Jaya Agung Pro
+    </h3>
+    <p class="text-center text-gray-700 max-w-3xl mx-auto mb-16">
+      Cetak media promosi, hingga layanan custom kini lebih cepat dan aman di Jaya Agung Pro. Ikuti langkah mudah berikut.
+    </p>
+
+    <!-- Grid Langkah -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6 text-left mb-16">
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="mb-3 flex justify-center">
+          <img src="assets/icons/choose.png" alt="Pilih Produk" class="w-20 h-20">
+        </div>
+        <h4 class="font-semibold text-lg text-red-700 mb-2 text-center">1. Pilih Layanan</h4>
+        <p class="text-gray-600 text-center">
+          Tentukan produk atau layanan Jaya Agung Pro yang ingin pesan.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="mb-3 flex justify-center">
+          <img src="assets/icons/form.png" alt="Isi Data" class="w-20 h-20">
+        </div>
+        <h4 class="font-semibold text-lg text-red-700 mb-2 text-center">2. Isi Detail</h4>
+        <p class="text-gray-600 text-center">
+         Kirim desain (jika ada) atau minta custom desain yang dibutuhkan sesuai produk yang dipilih.
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="mb-3 flex justify-center">
+          <img src="assets/icons/pay.png" alt="Proses" class="w-20 h-20">
+        </div>
+        <h4 class="font-semibold text-lg text-red-700 mb-2 text-center">3. Proses & Konfirmasi</h4>
+        <p class="text-gray-600 text-center">
+          Tim kami akan memproses pesanan dan memastikan semua sesuai permintaan sebelum finalisasi.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="mb-3 flex justify-center">
+          <img src="assets/icons/done.png" alt="Selesai" class="w-20 h-20">
+        </div>
+        <h4 class="font-semibold text-lg text-red-700 mb-2 text-center">4. Selesai & Diterima</h4>
+        <p class="text-gray-600 text-center">
+          Pesanan akan dikirim dan sesuai ekspedisi.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    
+<!-- Katalog Produk & Layanan -->
+<section id="produk" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl sm:text-4xl font-extrabold text-red-700 mb-10 text-center">
+      Katalog Produk & Layanan Jaya Agung Pro
+    </h3>
+    <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+      Temukan berbagai pilihan produk cetak dan promosi dari Jaya Agung Pro. 
+      Hubungi tim kami untuk mendapatkan penawaran harga terbaik.
+    </p>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-white shadow-md rounded-xl overflow-hidden">
+        <thead class="bg-red-600 text-white text-left">
+          <tr>
+            <th class="px-6 py-4 font-semibold">Kategori Produk</th>
+            <th class="px-6 py-4 font-semibold">Jenis</th>
+            <th class="px-6 py-4 font-semibold">Keterangan</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 divide-y divide-gray-200">
+
+          <!-- Banner & Spanduk -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Banner & Spanduk</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Banner Indoor</td>
+            <td class="px-6 py-4">Berbagai ukuran</td>
+            <td class="px-6 py-4">Cocok untuk event, promosi, dan pameran. Dicetak dengan kualitas tinggi.</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Spanduk Outdoor</td>
+            <td class="px-6 py-4">Tahan cuaca</td>
+            <td class="px-6 py-4">Bahan kuat dan warna tajam, ideal untuk promosi luar ruangan.</td>
+          </tr>
+
+          <!-- X Banner -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">X Banner</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">X Banner Standar</td>
+            <td class="px-6 py-4">60x160 cm</td>
+            <td class="px-6 py-4">Ringan dan mudah dipasang, cocok untuk display promosi di indoor.</td>
+          </tr>
+
+          <!-- Roll Up Banner -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Roll Up Banner</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Roll Up Premium</td>
+            <td class="px-6 py-4">85x200 cm</td>
+            <td class="px-6 py-4">Desain elegan dengan frame aluminium, praktis dibawa dan digunakan.</td>
+          </tr>
+
+          <!-- Brosur & Flyer -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Brosur & Flyer</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Brosur</td>
+            <td class="px-6 py-4">A4 / A5 / custom</td>
+            <td class="px-6 py-4">Media promosi efektif dengan desain menarik dan hasil cetak tajam.</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Flyer</td>
+            <td class="px-6 py-4">Full color</td>
+            <td class="px-6 py-4">Cetak flyer untuk promosi cepat dengan biaya terjangkau.</td>
+          </tr>
+
+          <!-- Nota -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Nota</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Nota NCR</td>
+            <td class="px-6 py-4">1 ply / 2 ply / 3 ply</td>
+            <td class="px-6 py-4">Cetak nota rangkap dengan kertas karbonless berkualitas.</td>
+          </tr>
+
+          <!-- Piagam / Sertifikat -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Piagam / Sertifikat</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Sertifikat Custom</td>
+            <td class="px-6 py-4">A4 / F4</td>
+            <td class="px-6 py-4">Cetak sertifikat resmi dengan desain elegan dan kertas premium.</td>
+          </tr>
+
+          <!-- Undangan -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Undangan</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Undangan Pernikahan</td>
+            <td class="px-6 py-4">Custom desain</td>
+            <td class="px-6 py-4">Undangan elegan sesuai tema acara Anda.</td>
+          </tr>
+
+          <!-- ID Card & Lanyard -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">ID Card & Lanyard</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">ID Card PVC</td>
+            <td class="px-6 py-4">Single / double side</td>
+            <td class="px-6 py-4">Cetak ID card tahan lama dengan kualitas tinggi.</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Lanyard</td>
+            <td class="px-6 py-4">Sablon / printing</td>
+            <td class="px-6 py-4">Tali lanyard custom sesuai kebutuhan branding.</td>
+          </tr>
+
+          <!-- Cetak Foto -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Cetak Foto</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Foto</td>
+            <td class="px-6 py-4">Berbagai ukuran</td>
+            <td class="px-6 py-4">Hasil cetak foto berkualitas tinggi dengan warna tajam.</td>
+          </tr>
+
+          <!-- Kartu Nama -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Kartu Nama</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Kartu Nama Custom</td>
+            <td class="px-6 py-4">Glossy / Doff</td>
+            <td class="px-6 py-4">Cetak kartu nama profesional untuk kesan pertama yang maksimal.</td>
+          </tr>
+
+          <!-- Sablon DTF -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Sablon DTF</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Sablon Transfer Film</td>
+            <td class="px-6 py-4">Full color</td>
+            <td class="px-6 py-4">Cetak desain pada berbagai media dengan teknik DTF berkualitas.</td>
+          </tr>
+
+          <!-- Stiker Cutting -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Stiker Cutting</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Stiker A3</td>
+            <td class="px-6 py-4">Indoor / outdoor</td>
+            <td class="px-6 py-4">Cetak stiker berbagai ukuran sesuai kebutuhan.</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Stiker Motor / Mobil</td>
+            <td class="px-6 py-4">Tahan cuaca</td>
+            <td class="px-6 py-4">Stiker custom untuk kendaraan dengan bahan berkualitas.</td>
+          </tr>
+
+          <!-- Kaos / Jersey -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Kaos / Jersey</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Kaos Sablon</td>
+            <td class="px-6 py-4">Cotton / Polyester</td>
+            <td class="px-6 py-4">Sablon kaos custom untuk event, komunitas, atau branding.</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Jersey Printing</td>
+            <td class="px-6 py-4">Full printing</td>
+            <td class="px-6 py-4">Jersey olahraga dengan desain custom dan bahan nyaman.</td>
+          </tr>
+
+          <!-- Produk Custom -->
+          <tr class="bg-gray-100">
+            <td class="px-6 py-4 font-semibold text-red-700" colspan="3">Produk Custom</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4">Cetak Sesuai Pesanan</td>
+            <td class="px-6 py-4">Custom</td>
+            <td class="px-6 py-4">Kami melayani berbagai jenis cetakan sesuai kebutuhan Anda.</td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="#kontak" class="inline-block bg-red-600 text-white px-8 py-3 rounded-full text-lg font-medium hover:bg-red-700 transition duration-300 shadow-lg">
+        Hubungi Kami untuk Penawaran
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    
+  </div>
+</section>
+
+<!-- Testimoni -->
+<section id="testimoni" class="py-20 bg-gradient-to-br from-red-50 via-white to-red-100 relative overflow-hidden">
+  <!-- Ornamen -->
+  <div class="absolute -top-32 -left-32 w-72 h-72 bg-red-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float-slow"></div>
+  <div class="absolute -bottom-32 -right-32 w-72 h-72 bg-yellow-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float-slow2"></div>
+
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <h3 class="text-3xl md:text-4xl font-extrabold text-red-700 text-center mb-14" data-aos="fade-up">
+      Apa Kata Pengguna?
+    </h3>
+
+    <!-- Testimoni Cards -->
+    <div class="grid md:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="100">
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300">
+        <p class="text-gray-700 italic mb-4 text-center text-sm">“Pelayanan sangat cepat dan profesional, prosesnya jelas.”</p>
+        <h4 class="text-center font-semibold text-red-700">Rizky – Pelanggan Jaya Agung Pro</h4>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300">
+        <p class="text-gray-700 italic mb-4 text-center text-sm">“Tidak ribet! Tinggal kirim data, langsung diproses dengan aman.”</p>
+        <h4 class="text-center font-semibold text-red-700">Andi – Mitra Jaya Agung Pro</h4>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-300">
+        <p class="text-gray-700 italic mb-4 text-center text-sm">“Produk berkualitas, admin ramah, dan selalu fast respon.”</p>
+        <h4 class="text-center font-semibold text-red-700">Rizal – Pelanggan Setia</h4>
+      </div>
+    </div>
+
+    <!-- Slider Testimoni Teks -->
+    <div class="mt-20" data-aos="fade-up" data-aos-delay="300">
+      <h4 class="text-2xl font-bold text-center text-red-700 mb-8">Bukti Testimoni Pengguna</h4>
+
+      <div class="relative max-w-xl mx-auto overflow-hidden rounded-xl shadow-xl bg-white">
+        <div id="slider" class="flex transition-transform duration-700 ease-in-out">
+          <!-- Slide 1 -->
+          <div class="min-w-full flex flex-col justify-center items-center p-8">
+            <p class="text-center italic text-gray-700">"Sudah beberapa kali order di Jaya Agung Pro, selalu puas. Rekomendasi banget!"</p>
+            <span class="mt-4 font-semibold text-red-700">Budi</span>
+          </div>
+          <!-- Slide 2 -->
+          <div class="min-w-full flex flex-col justify-center items-center p-8">
+            <p class="text-center italic text-gray-700">"Respon cepat, layanan jelas, dan hasilnya sesuai permintaan."</p>
+            <span class="mt-4 font-semibold text-red-700">Siti</span>
+          </div>
+          <!-- Slide 3 -->
+          <div class="min-w-full flex flex-col justify-center items-center p-8">
+            <p class="text-center italic text-gray-700">"Proses mudah, aman, dan terpercaya. Pasti order lagi."</p>
+            <span class="mt-4 font-semibold text-red-700">Dewi</span>
+          </div>
+        </div>
+
+        <!-- Tombol Navigasi -->
+        <button id="prev" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 focus:outline-none focus:ring-4 focus:ring-red-300 transition-all duration-300 group">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+        
+        <button id="next" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 focus:outline-none focus:ring-4 focus:ring-red-300 transition-all duration-300 group">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- Kontak & Footer (Konsep Merah Jaya Agung Pro) -->
+<section id="kontak" class="py-16 bg-white text-gray-800 relative overflow-hidden">
+  <!-- Ornamen lingkaran blur merah -->
+  <div class="absolute -top-20 -left-20 w-48 h-48 bg-red-200 rounded-full mix-blend-multiply filter blur-2xl opacity-20 animate-float-slow"></div>
+  <div class="absolute -bottom-20 -right-20 w-48 h-48 bg-red-100 rounded-full mix-blend-multiply filter blur-2xl opacity-20 animate-float-slow2"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 z-10">
+    <!-- Form Kontak -->
+    <div data-aos="fade-right">
+      <h3 class="text-3xl font-bold mb-6 text-red-800">Hubungi Kami</h3>
+      <form onsubmit="submitToWA(event)" class="space-y-4 text-base">
+        <input id="name" type="text" placeholder="Nama Anda" required
+               class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500" />
+        <textarea id="message" placeholder="Tulis pesan anda..." required
+                  class="w-full p-3 rounded-md border border-gray-300 h-28 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+        <button type="submit"
+                class="bg-red-700 text-white px-6 py-3 rounded-md font-medium hover:bg-red-600 transition-transform transform hover:scale-105">
+          Kirim
+        </button>
+      </form>
+    </div>
+
+    <!-- Info Kontak -->
+    <div data-aos="fade-left" class="space-y-6">
+      <h3 class="text-3xl font-bold text-red-800">Kontak Cepat</h3>
+
+      <!-- Informasi Kontak -->
+      <div class="space-y-4 text-gray-700">
+        <!-- WhatsApp -->
+        <div class="flex items-center space-x-3">
+          <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp" class="w-5 h-5">
+          <a href="https://wa.me/6287770713632" 
+             class="text-red-600 hover:text-red-500 transition-colors">
+            +62 877-7071-3632
+          </a>
+        </div>
+
+        <!-- Email -->
+        <div class="flex items-center space-x-3">
+          <img src="https://img.icons8.com/color/48/000000/apple-mail.png" alt="Email" class="w-5 h-5">
+          <a href="mailto:jayagungpro@gmail.com" 
+             class="text-red-600 hover:text-red-500 transition-colors">
+           jayagungpro@gmail.com
+          </a>
+        </div>
+      </div>
+
+    <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-red-600">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!3m2!1sid!2sid!4v1755241247882!5m2!1sid!2sid!6m8!1m7!1sqallXHCLqpYPXJ0CAlI0rg!2m2!1d-7.410965145334251!2d111.4435836412691!3f132.4015358856121!4f8.22137792975893!5f0.7820865974627469"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-red-700 text-white py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+    
+    <!-- Brand -->
+    <div>
+      <h2 class="text-xl font-bold tracking-wide">Jaya Agung Pro</h2>
+      <p class="text-sm opacity-80">Digital Printing</p>
+    </div>
+
+
+    <!-- Hak Cipta -->
+    <div class="text-xs opacity-70">
+      &copy; 2025 <strong>Jaya Agung Pro</strong>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+  
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
